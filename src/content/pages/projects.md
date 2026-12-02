@@ -31,6 +31,7 @@ Nextray now serves as the backbone for nearly everything I build—from self-hos
 It's held together by Linux, Docker, Tailscale, Cloudflare, and an amount of optimism that occasionally exceeds good engineering practices.
 
 Link: [uptime.nextray.id](https://uptime.nextray.id)
+My Homelab Dashboard: [home.nextray.id](https://home.nextray.id)
 
 ---
 
